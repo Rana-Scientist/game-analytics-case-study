@@ -1,0 +1,38 @@
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# specific files
+test.py
+Funnel_ABtesting.ipynb
+Data_Dictionary.txt
+
+game_analytics_ab_funnel.csv
+daily_game_metrics.csv
+sessions.csv
+users.csv
+transactions.csv
+
+# Data files
+data_making/
+Data_Making/
+
+
